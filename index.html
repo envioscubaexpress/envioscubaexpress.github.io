@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Envíos Cuba Express | Productos con envío a Cuba</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: system-ui, sans-serif; background:#f7f7f7; color:#1a1a1a; }
+
+  header {
+    background: linear-gradient(135deg,#0b3d91,#1e5bc6);
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1 { font-size:1.9rem; letter-spacing:.5px; }
+  header .tag { opacity:.9; font-size:.95rem; margin-top:8px; }
+  header .badges { margin-top:14px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  header .badges span { background:rgba(255,255,255,.15); padding:6px 12px; border-radius:20px; font-size:.8rem; }
+
+  .section-title { text-align:center; font-size:1.3rem; margin:30px 0 6px; }
+  .section-sub { text-align:center; color:#666; font-size:.9rem; margin-bottom:10px; }
+
+  .grid {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:18px; padding:20px; max-width:1050px; margin:0 auto;
+  }
+  .card {
+    background:#fff; border-radius:14px; overflow:hidden;
+    box-shadow:0 3px 14px rgba(0,0,0,.08); display:flex; flex-direction:column;
+    transition:transform .2s;
+  }
+  .card:hover { transform:translateY(-4px); }
+  .card img { width:100%; height:210px; object-fit:cover; background:#eee; }
+  .card-body { padding:16px; display:flex; flex-direction:column; gap:10px; flex:1; }
+  .card h3 { font-size:1.05rem; }
+  .card p { font-size:.88rem; color:#555; flex:1; }
+  .price { font-weight:800; font-size:1.25rem; color:#0b3d91; }
+  .btn {
+    display:block; text-align:center; background:#25D366; color:#fff;
+    padding:12px; border-radius:10px; text-decoration:none; font-weight:700;
+    transition:background .2s; border:none; cursor:pointer; font-size:.95rem;
+  }
+  .btn:hover { background:#1ebe5a; }
+
+  /* Formulario modal */
+  .modal {
+    display:none; position:fixed; inset:0; background:rgba(0,0,0,.6);
+    z-index:200; align-items:center; justify-content:center; padding:20px;
+  }
+  .modal.active { display:flex; }
+  .modal-box {
+    background:#fff; border-radius:16px; padding:22px; max-width:420px; width:100%;
+    box-shadow:0 10px 40px rgba(0,0,0,.3);
+  }
+  .modal-box h3 { margin-bottom:14px; font-size:1.1rem; }
+  .modal-box label { display:block; font-size:.85rem; margin:10px 0 4px; color:#333; }
+  .modal-box input, .modal-box select {
+    width:100%; padding:10px; border:1px solid #ccc; border-radius:8px; font-size:.95rem;
+  }
+  .modal-box .btn { margin-top:16px; }
+  .modal-box .close {
+    float:right; cursor:pointer; font-size:1.3rem; color:#888; border:none; background:none;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Envíos Cuba Express</h1>
+  <p class="tag">Productos con envío directo a Cuba 🇨🇺</p>
+  <div class="badges">
+    <span>📦 Envíos a Cuba</span>
+    <span>💳 Pago por Zelle</span>
+    <span>💬 Pedidos por WhatsApp</span>
+  </div>
+</header>
+
+<h2 class="section-title">Nuestros productos</h2>
+<p class="section-sub">Elige tu producto y solicítalo</p>
+
+<div class="grid">
+
+  <!-- ===== PRODUCTO 1 ===== -->
+  <div class="card">
+    <img src="img/producto1.jpg" alt="Producto 1">
+    <div class="card-body">
+      <h3>Nombre del Producto 1</h3>
+      <p>Descripción breve del producto.</p>
+      <span class="price">$25.00</span>
+      <button class="btn" onclick="abrirPedido('Producto 1','$25.00')">Solicitar compra</button>
+    </div>
+  </div>
+
+  <!-- ===== PRODUCTO 2 ===== -->
+  <div class="card">
+    <img src="img/producto2.jpg" alt="Producto 2">
+    <div class="card-body">
+      <h3>Nombre del Producto 2</h3>
+      <p>Descripción breve del producto.</p>
+      <span class="price">$40.00</span>
+      <button class="btn" onclick="abrirPedido('Producto 2','$40.00')">Solicitar compra</button>
+    </div>
+  </div>
+
+  <!-- ===== PRODUCTO 3 ===== -->
+  <div class="card">
+    <img src="img/producto3.jpg" alt="Producto 3">
+    <div class="card-body">
+      <h3>Nombre del Producto 3</h3>
+      <p>Descripción breve del producto.</p>
+      <span class="price">$15.00</span>
+      <button class="btn" onclick="abrirPedido('Producto 3','$15.00')">Solicitar compra</button>
+    </div>
+  </div>
+
+  <!-- Copia y pega más bloques <div class="card">...</div> -->
+
+</div>
+
+<h2 class="section-title">¿Cómo comprar?</h2>
+<div class="steps" style="max-width:750px;margin:0 auto;padding:0 20px 10px;display:grid;gap:12px;">
+  <div class="step" style="background:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+    <div class="num" style="background:#0b3d91;color:#fff;min-width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;">1</div>
+    <p style="font-size:.92rem;">Elige tu producto y pulsa “Solicitar compra”.</p>
+  </div>
+  <div class="step" style="background:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+    <div class="num" style="background:#0b3d91;color:#fff;min-width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;">2</div>
+    <p style="font-size:.92rem;">Completa tus datos y envía la solicitud.</p>
+  </div>
+  <div class="step" style="background:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+    <div class="num" style="background:#0b3d91;color:#fff;min-width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;">3</div>
+    <p style="font-size:.92rem;">Te responderemos por correo o WhatsApp con los datos de pago (Zelle).</p>
+  </div>
+  <div class="step" style="background:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+    <div class="num" style="background:#0b3d91;color:#fff;min-width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;">4</div>
+    <p style="font-size:.92rem;">Realizas el pago y preparamos tu envío a Cuba. 🇨🇺</p>
+  </div>
+</div>
+
+<footer style="text-align:center;padding:34px 20px;font-size:.85rem;color:#777;margin-top:20px;">
+  © 2026 Envíos Cuba Express · Envíos a Cuba · Pago por Zelle
+</footer>
+
+<!-- Modal de pedido -->
+<div class="modal" id="modalPedido">
+  <div class="modal-box">
+    <button class="close" onclick="cerrarPedido()">✕</button>
+    <h3>Completa tu solicitud</h3>
+    <form action="https://formsubmit.co/ecubaexpresss@gmail.com" method="POST">
+      <!-- Configuración FormSubmit -->
+      <input type="hidden" name="_subject" value="Nuevo pedido - Envíos Cuba Express">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="Producto" id="productoNombre">
+      <input type="hidden" name="Precio" id="productoPrecio">
+
+      <label>Tu nombre</label>
+      <input type="text" name="Nombre" required>
+
+      <label>Tu correo electrónico</label>
+      <input type="email" name="Email" required>
+
+      <label>Tu WhatsApp (con código de país)</label>
+      <input type="text" name="WhatsApp" required placeholder="Ej: +53 5 123 4567">
+
+      <label>Mensaje adicional (opcional)</label>
+      <input type="text" name="Mensaje">
+
+      <button type="submit" class="btn">Enviar solicitud</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function abrirPedido(nombre, precio) {
+    document.getElementById('productoNombre').value = nombre;
+    document.getElementById('productoPrecio').value = precio;
+    document.getElementById('modalPedido').classList.add('active');
+  }
+  function cerrarPedido() {
+    document.getElementById('modalPedido').classList.remove('active');
+  }
+</script>
+
+</body>
+</html>
