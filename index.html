@@ -33,12 +33,15 @@
   .card img { width:100%; height:210px; object-fit:cover; background:#eee; }
   .card-body { padding:16px; display:flex; flex-direction:column; gap:10px; flex:1; }
   .card h3 { font-size:1.05rem; }
-  .card p { font-size:.88rem; color:#555; flex:1; }
-  .price { font-weight:800; font-size:1.25rem; color:#0b3d91; }
+  /* Ajuste para que las descripciones largas se vean bien */
+  .card p { font-size:.85rem; color:#555; flex:1; line-height: 1.4; }
+  .price { font-weight:800; font-size:1.25rem; color:#0b3d91; margin-top: 5px; }
+  
   .btn {
     display:block; text-align:center; background:#25D366; color:#fff;
     padding:12px; border-radius:10px; text-decoration:none; font-weight:700;
     transition:background .2s; border:none; cursor:pointer; font-size:.95rem;
+    margin-top: 10px;
   }
   .btn:hover { background:#1ebe5a; }
 
@@ -84,35 +87,33 @@
 
 <div class="grid">
 
-  <!-- PRODUCTO 1 REAL -->
+  <!-- PRODUCTO 1: BALITA DE GAS -->
   <div class="card">
-    <!-- Imagen provisional -->
     <img src="https://images.unsplash.com/photo-1585674365124-8813f66203f6?q=80&w=400&auto=format&fit=crop" alt="Balita de gas de 20kg">
     <div class="card-body">
-      <h3>Balita de gas de 20kg</h3>
-      <p>Balón de gas licuado de 20 kilogramos. Relleno y garantizado.</p>
+      <h3>Balita de Gas de 20kg</h3>
+      <p>Cilindro de Gas de 20kg con 37 litros de líquido, la cual se entrega con todos sus accesorios y demás.</p>
       <span class="price">$50.00</span>
-      <!-- Botón de WhatsApp actualizado -->
-      <a class="btn" target="_blank" href="https://wa.me/18762153257?text=Hola%20Env%C3%ADos%20Cuba%20Express,%20quiero%20comprar%20la%20Balita%20de%20gas%20de%2020kg%20($50.00).">
+      <a class="btn" target="_blank" href="https://wa.me/18762153257?text=Hola%20Env%C3%ADos%20Cuba%20Express,%20quiero%20comprar%20la%20Balita%20de%20Gas%20de%2020kg%20($50.00).">
          Pedir por WhatsApp
       </a>
     </div>
   </div>
 
-  <!-- PRODUCTO 2 (Oculto o de prueba por ahora) -->
+  <!-- PRODUCTO 2: COMBO DE ALIMENTOS -->
   <div class="card">
-    <img src="img/producto2.jpg" alt="Producto 2">
+    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=400&auto=format&fit=crop" alt="Combo de Alimentos">
     <div class="card-body">
-      <h3>Nombre del Producto 2</h3>
-      <p>Descripción breve del producto.</p>
-      <span class="price">$40.00</span>
-      <a class="btn" target="_blank" href="https://wa.me/18762153257?text=Hola%20Env%C3%ADos%20Cuba%20Express,%20quiero%20comprar%20el%20Producto%202%20($40.00).">
+      <h3>Combo de Alimentos</h3>
+      <p>Incluye: Arroz, Pollo, Caja de Aceite, 2 cartones de huevo, 3 Café La Llave, Azúcar y caja de carne mixta.</p>
+      <span class="price">$130.00</span>
+      <a class="btn" target="_blank" href="https://wa.me/18762153257?text=Hola%20Env%C3%ADos%20Cuba%20Express,%20quiero%20comprar%20el%20Combo%20de%20Alimentos%20($130.00).">
          Pedir por WhatsApp
       </a>
     </div>
   </div>
 
-  <!-- PRODUCTO 3 (Oculto o de prueba por ahora) -->
+  <!-- PRODUCTO 3 (Aún en blanco) -->
   <div class="card">
     <img src="img/producto3.jpg" alt="Producto 3">
     <div class="card-body">
