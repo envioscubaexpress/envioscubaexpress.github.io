@@ -17,13 +17,6 @@
   header .badges { margin-top:14px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
   header .badges span { background:rgba(255,255,255,.15); padding:6px 12px; border-radius:20px; font-size:.8rem; }
 
-  .contacto-inicio {
-    margin-top: 20px; background: rgba(255,255,255,0.15); padding: 15px; 
-    border-radius: 12px; display: inline-block; text-align: left;
-  }
-  .contacto-inicio p { font-size: 0.95rem; margin-bottom: 8px; }
-  .contacto-inicio p:last-child { margin-bottom: 0; }
-
   .section-title { text-align:center; font-size:1.3rem; margin:30px 0 6px; }
   .section-sub { text-align:center; color:#666; font-size:.9rem; margin-bottom:10px; }
 
@@ -54,7 +47,19 @@
   .step .num { background:#0b3d91; color:#fff; min-width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:.9rem; }
   .step p { font-size:.92rem; }
 
-  footer { text-align:center; padding:34px 20px; font-size:.85rem; color:#777; margin-top:20px; }
+  /* NUEVA SECCIÓN DE CONTACTO AL FINAL */
+  .contacto-final {
+    text-align: center;
+    background: #fff;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 4px solid #0b3d91;
+  }
+  .contacto-final h2 { font-size: 1.3rem; margin-bottom: 15px; color: #0b3d91; }
+  .contacto-final p { font-size: 1rem; margin-bottom: 10px; color: #333; }
+  .contacto-final a { color: #1e5bc6; text-decoration: none; font-weight: bold; }
+
+  footer { text-align:center; padding:20px; font-size:.85rem; color:#777; background: #e9e9e9; }
 
   .wa-float {
     position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff;
@@ -72,11 +77,6 @@
   <div class="badges">
     <span>📦 Envíos a Cuba</span>
     <span>💬 Pedidos por WhatsApp</span>
-  </div>
-  
-  <div class="contacto-inicio">
-    <p>📧 Escríbenos: <strong>ecubaexpresss@gmail.com</strong></p>
-    <p>📱 WhatsApp: <strong>+1 (876) 215-3257</strong></p>
   </div>
 </header>
 
@@ -129,6 +129,13 @@
   <div class="step"><div class="num">2</div><p>Se abrirá un chat con nosotros con tu pedido listo.</p></div>
   <div class="step"><div class="num">3</div><p>Te diremos cómo realizar el pago y coordinamos tu envío.</p></div>
   <div class="step"><div class="num">4</div><p>Preparamos tu pedido y lo enviamos a Cuba. 🇨🇺</p></div>
+</div>
+
+<!-- NUEVA SECCIÓN DE CONTACTO AL FINAL -->
+<div class="contacto-final">
+  <h2>¿Tienes dudas? Contáctanos</h2>
+  <p>📧 Escríbenos: <strong>ecubaexpresss@gmail.com</strong></p>
+  <p>📱 WhatsApp: <a href="https://wa.me/18762153257" target="_blank">+1 (876) 215-3257</a></p>
 </div>
 
 <footer>
